@@ -1,0 +1,32 @@
+h4 { 
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+body { 
+    background-color: rgb(246, 141, 12);
+}
+
+h1 {
+    font-family: Verdana;
+    background-color: aquamarine;
+    margin-top: auto;
+    margin: auto;
+    text-align: center;
+    border-style: solid;
+}
+table { 
+    margin: auto;
+}
+input {
+    background-color: cadetblue;
+}
+#contact:hover {
+background-color: rgb(228, 10, 68);
+}
+img {
+    display: block;
+}
+span{
+    text-align: right;
+}
